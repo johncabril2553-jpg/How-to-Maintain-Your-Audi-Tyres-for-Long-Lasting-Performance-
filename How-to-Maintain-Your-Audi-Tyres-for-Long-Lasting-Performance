@@ -1,0 +1,7 @@
+echo "# How-to-Maintain-Your-Audi-Tyres-for-Long-Lasting-Performance-" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/johncabril2553-jpg/How-to-Maintain-Your-Audi-Tyres-for-Long-Lasting-Performance-.git
+git push -u origin main
